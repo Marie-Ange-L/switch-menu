@@ -4,7 +4,7 @@
 	box-sizing: border-box;
 }
 
-body {
+main {
 	font-family: "Roboto", sans-serif;
 	display: flex;
 	flex-direction: column;
@@ -13,4 +13,13 @@ body {
 	height: 100vh;
 	overflow: hidden;
 	margin: 0;
+	background-color: lightgray;
+}
+
+i.fa-up-right-from-square {
+	font-size: 8px;
+}
+
+i.fa-circle-user {
+	font-size: 20px;
 }
